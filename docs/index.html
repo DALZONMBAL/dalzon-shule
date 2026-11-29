@@ -399,7 +399,6 @@
                 scaleX(1);
         }
 
-
         /* =====================================================
            HEADER ACTIONS
            ===================================================== */
@@ -797,8 +796,7 @@
                 1px solid
                 rgba(255,255,255,.17);
 
-            background:
-                rgba(255,255,255,.07);
+            background:                rgba(255,255,255,.07);
 
             backdrop-filter:
                 blur(14px);
@@ -1197,8 +1195,7 @@
 
 
         /* =====================================================
-           CTA
-           ===================================================== */
+           CTA           ===================================================== */
 
         .cta {            position: relative;
 
@@ -1597,8 +1594,7 @@
                 background:
                     rgba(255,255,255,.98);
 
-                border-color:
-                    var(--border-light);
+                border-color:                    var(--border-light);
             }
             .nav.open {
                 display: flex;
@@ -1964,15 +1960,6 @@
                 <div class="hero-content reveal">
 
 
-                    <div class="eyebrow">
-
-                        <span class="status"></span>
-
-                        ÉCOSYSTÈME ÉDUCATIF NUMÉRIQUE
-
-                    </div>
-
-
                     <h1 class="hero-title">
 
                         Connecter
@@ -1997,7 +1984,6 @@
                         la gestion de la vie scolaire, renforce la communication
                         entre les établissements et les familles, et accompagne
                         les acteurs de l’éducation dans leur quotidien.
-
                     </p>
 
                     <div class="hero-buttons">
@@ -2397,8 +2383,7 @@
                             </div>
 
                             <span class="ecosystem-arrow">
-                                →
-                            </span>
+                                →                            </span>
 
                         </a>
 
@@ -2797,8 +2782,7 @@
             document.getElementById("themeIcon");
 
         const themeColor =
-            document.getElementById("themeColor");
-        const modal =
+            document.getElementById("themeColor");        const modal =
             document.getElementById("comingSoonModal");
 
         const modalText =
@@ -3198,7 +3182,6 @@
                     !mobileMenu.contains(
                         event.target
                     )                ) {
-
                     nav.classList.remove(
                         "open"
                     );
@@ -3363,6 +3346,116 @@ body.light .nav-link:hover{color:#102039}
   }
 })();
 </script>
+
+
+<!-- DALZON SHULE — LIQUID GLASS EXPERIENCE -->
+<style id="dalzon-liquid-glass">
+:root{
+ --glass-edge:rgba(224,239,255,.19);
+ --glass-edge-soft:rgba(224,239,255,.10);
+ --glass-fill:rgba(255,255,255,.055);
+ --glass-highlight:rgba(255,255,255,.13);
+ --ice-blue:#a8d5ff;
+ --ice-cyan:#8de8e0;
+}
+body:not(.light){
+ background:
+  radial-gradient(ellipse at 50% -15%,rgba(76,139,220,.20),transparent 48%),
+  radial-gradient(ellipse at 8% 48%,rgba(52,111,180,.11),transparent 34%),
+  radial-gradient(ellipse at 92% 78%,rgba(65,178,171,.08),transparent 32%),
+  #050a12;
+}
+.site-background .background-grid{opacity:.035}
+.site-background .light-orb{opacity:.3;filter:blur(125px)}
+.hero{min-height:min(850px,100svh);display:flex;align-items:center}
+.hero-photo{transform:scale(1.025);filter:saturate(.78) contrast(1.08)}
+.hero-overlay{background:linear-gradient(90deg,rgba(4,9,17,.94) 0%,rgba(4,9,17,.77) 43%,rgba(4,9,17,.25) 100%)}
+.hero-content{max-width:790px}
+.hero-title{font-size:clamp(48px,7.2vw,94px);letter-spacing:-.072em;line-height:.99;font-weight:650}
+.hero-title-accent{
+ background:linear-gradient(105deg,#f3f8ff 4%,#a9d2ff 42%,#83e3dc 88%);
+ -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+ filter:drop-shadow(0 8px 32px rgba(112,178,255,.13))
+}
+.hero-description{max-width:620px;color:rgba(235,243,253,.78);font-size:clamp(15px,1.35vw,18px);line-height:1.9}
+.hero-description strong{color:#fff;font-weight:650;letter-spacing:.04em}
+.hero-buttons{align-items:center;gap:13px}
+.button-primary,.login-button{
+ position:relative;overflow:hidden;border:1px solid rgba(220,239,255,.32);
+ background:linear-gradient(145deg,rgba(137,190,255,.96),rgba(49,112,202,.94));
+ box-shadow:0 10px 34px rgba(51,119,207,.25),inset 0 1px 0 rgba(255,255,255,.48);
+}
+.button-primary::after,.login-button::after{
+ content:"";position:absolute;inset:0;pointer-events:none;
+ background:linear-gradient(115deg,transparent 18%,rgba(255,255,255,.25) 48%,transparent 72%);
+ transform:translateX(-120%);transition:transform .7s ease;
+}
+.button-primary:hover::after,.login-button:hover::after{transform:translateX(120%)}
+.button-secondary{
+ border:1px solid var(--glass-edge);background:rgba(255,255,255,.045);
+ box-shadow:inset 0 1px 0 rgba(255,255,255,.09),0 12px 35px rgba(0,0,0,.12);
+ backdrop-filter:blur(22px) saturate(155%);-webkit-backdrop-filter:blur(22px) saturate(155%);
+}
+.hero-stat,.card,.ecosystem-main,.ecosystem-side,.cta,.store-button{
+ isolation:isolate;position:relative;overflow:hidden;
+ border:1px solid var(--glass-edge-soft);
+ background:linear-gradient(145deg,rgba(255,255,255,.085),rgba(255,255,255,.025) 48%,rgba(129,177,232,.045));
+ box-shadow:inset 0 1px 0 rgba(255,255,255,.13),inset 0 -1px 0 rgba(255,255,255,.025),0 22px 65px rgba(0,0,0,.2);
+ backdrop-filter:blur(26px) saturate(155%);-webkit-backdrop-filter:blur(26px) saturate(155%);
+}
+.hero-stat::before,.card::after,.ecosystem-main::after,.ecosystem-side::after,.cta::after,.store-button::before{
+ content:"";position:absolute;z-index:-1;pointer-events:none;inset:0;
+ background:linear-gradient(125deg,rgba(255,255,255,.13),transparent 24%,transparent 68%,rgba(130,194,255,.055));
+}
+.hero-stat{border-radius:19px;padding:16px 19px}
+.hero-stat strong{color:#f6f9ff;font-weight:620}
+.hero-stat span{color:rgba(223,234,248,.64)}
+.card,.ecosystem-main,.ecosystem-side{border-radius:26px}
+.card{padding:30px}
+.card:hover,.ecosystem-main:hover,.ecosystem-side:hover{
+ transform:translateY(-5px);border-color:rgba(178,216,255,.28);
+ box-shadow:inset 0 1px 0 rgba(255,255,255,.17),0 30px 75px rgba(0,0,0,.28);
+}
+.card-icon,.ecosystem-link-icon{
+ border:1px solid rgba(196,224,255,.18);
+ background:linear-gradient(145deg,rgba(155,203,255,.18),rgba(111,226,216,.075));
+ box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 10px 28px rgba(0,0,0,.16);
+ backdrop-filter:blur(16px);
+}
+.section-title,.cta-title{letter-spacing:-.055em}
+.section-text,.card p,.ecosystem-main p,.cta-text{color:rgba(226,237,250,.7);line-height:1.85}
+.section-label{color:#a7cfff;letter-spacing:.16em}
+.ecosystem-link{
+ border:1px solid rgba(218,235,255,.105);
+ background:rgba(255,255,255,.035);
+ backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);
+}
+.ecosystem-link:hover{background:rgba(166,207,255,.09);border-color:rgba(195,224,255,.25)}
+.cta{border-radius:32px;background:linear-gradient(135deg,rgba(35,69,111,.72),rgba(8,23,39,.88));}
+.footer{background:rgba(3,7,13,.58);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px)}
+.header.scrolled{background:rgba(7,13,22,.68);border-color:rgba(224,239,255,.13);backdrop-filter:blur(28px) saturate(160%);-webkit-backdrop-filter:blur(28px) saturate(160%)}
+body.light .hero-overlay{background:linear-gradient(90deg,rgba(8,18,31,.88),rgba(8,18,31,.63) 48%,rgba(8,18,31,.2))}
+body.light .hero-description{color:rgba(245,249,255,.86)}
+body.light .hero-stat span{color:rgba(237,245,255,.72)}
+body.light .card,body.light .ecosystem-main,body.light .ecosystem-side,body.light .hero-stat{
+ background:linear-gradient(145deg,rgba(255,255,255,.82),rgba(238,246,255,.65));
+ border-color:rgba(56,91,135,.14);box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 18px 55px rgba(33,61,96,.09);
+}
+body.light .card h3,body.light .ecosystem-main h3{color:#102039}
+body.light .card p,body.light .ecosystem-main p,body.light .section-text{color:#53657b}
+body.light .hero-stat strong{color:#fff}
+@media(max-width:760px){
+ .hero{min-height:unset;display:block}
+ .hero-overlay{background:linear-gradient(180deg,rgba(4,9,17,.52),rgba(4,9,17,.83) 34%,rgba(4,9,17,.97) 100%)}
+ .hero-content{padding-top:24px}
+ .hero-title{font-size:clamp(46px,12vw,70px)}
+ .hero-stat{backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+ .card,.ecosystem-main,.ecosystem-side{border-radius:22px}
+}
+@media(prefers-reduced-motion:reduce){
+ .button-primary::after,.login-button::after{display:none}
+}
+</style>
 
 </body>
 </html>
