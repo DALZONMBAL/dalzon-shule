@@ -1,0 +1,27 @@
+{
+  "id": "/",
+  "name": "DALZON SHULE — Connecter l’École à la Maison",
+  "short_name": "DALZON SHULE",
+  "description": "L’écosystème éducatif numérique de DALZON SHULE.",
+  "lang": "fr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#050b14",
+  "theme_color": "#07111f",
+  "icons": [
+    {
+      "src": "https://i.postimg.cc/1V66N19t/Chat-GPT-Image-4-aout-2026-09-22-33.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://i.postimg.cc/1V66N19t/Chat-GPT-Image-4-aout-2026-09-22-33.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
