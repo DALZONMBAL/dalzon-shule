@@ -3291,37 +3291,20 @@ body.light .nav-link:hover{color:#102039}
     modal.setAttribute("aria-hidden","false");
   }
 
-  async function installApp(){
-    if (!installPrompt) {
-      showInstallHelp();
-      return;
-    }
-    installPrompt.prompt();
-    try { await installPrompt.userChoice; }
-    finally { installPrompt = null; }
+  function installApp(){
+    // L'installation doit être déclenchée sur l'origine de l'application,
+    // jamais sur le domaine de la vitrine.
+    window.location.assign(appUrl + "?install=1");
   }
 
   function makeInstallButton(){
     const button = document.createElement("button");
     button.type = "button";
     button.className = "button button-primary pwa-install-trigger";
-    button.textContent = "Installer DALZON SHULE";
+    button.textContent = "Installer l’application";
     button.addEventListener("click", installApp);
     return button;
   }
-
-  window.addEventListener("beforeinstallprompt", function(event){
-    event.preventDefault();
-    installPrompt = event;
-  });
-
-  window.addEventListener("appinstalled", function(){
-    installPrompt = null;
-    document.querySelectorAll(".pwa-install-trigger").forEach(function(button){
-      button.textContent = "Application installée";
-      button.disabled = true;
-    });
-  });
 
   const heroButtons = document.querySelector(".hero-buttons");
   if (heroButtons) heroButtons.appendChild(makeInstallButton());
@@ -3335,14 +3318,6 @@ body.light .nav-link:hover{color:#102039}
     openApp.className = "button button-secondary";
     openApp.textContent = "Ouvrir l’application";
     stores.appendChild(openApp);
-  }
-
-  if ("serviceWorker" in navigator && location.protocol === "https:") {
-    window.addEventListener("load", function(){
-      navigator.serviceWorker.register("./sw.js", {scope:"./"}).catch(function(error){
-        console.warn("DALZON SHULE : service worker non enregistré.", error);
-      });
-    });
   }
 })();
 </script>
