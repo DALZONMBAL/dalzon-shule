@@ -3,6 +3,9 @@
 <head>
 
     <meta charset="UTF-8">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 
     <meta name="viewport"
           content="width=device-width, initial-scale=1.0">
@@ -539,9 +542,7 @@
             z-index: -5;
 
             background:
-                url(
-                    "https://images.pexels.com/photos/5530483/pexels-photo-5530483.jpeg?auto=compress&cs=tinysrgb&w=2200"
-                )
+                none
                 center / cover no-repeat;
 
             transform:
@@ -1771,9 +1772,7 @@
 
 
     <style id="dalzon-public-site-upgrade">
-        .ds-launch-status{display:inline-flex;align-items:center;gap:9px;margin:0 0 26px;padding:8px 13px;border-radius:999px;color:#a9d4ff;background:rgba(33,132,255,.12);border:1px solid rgba(105,177,255,.35);font-size:12px;font-weight:800;letter-spacing:.025em;box-shadow:0 8px 28px rgba(18,103,210,.12)}
-        .ds-launch-status svg{width:19px;height:19px;fill:#168cff;stroke:#fff;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
-        .ds-feature-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:17px}
+.ds-feature-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:17px}
         .ds-feature-card,.ds-start-card{min-width:0;padding:25px;border-radius:23px;border:1px solid rgba(172,205,244,.14);background:linear-gradient(145deg,rgba(255,255,255,.075),rgba(255,255,255,.025));box-shadow:inset 0 1px 0 rgba(255,255,255,.08),0 18px 45px rgba(0,0,0,.13);transition:transform .25s,border-color .25s,background .25s}
         .ds-feature-card:hover,.ds-start-card:hover{transform:translateY(-5px);border-color:rgba(115,179,255,.4);background:rgba(35,86,143,.16)}
         .ds-feature-icon{display:grid;place-items:center;width:44px;height:44px;margin-bottom:18px;border-radius:14px;color:#a9d2ff;background:rgba(62,139,235,.14);border:1px solid rgba(135,190,255,.2);font-size:23px;font-weight:700}
@@ -1809,6 +1808,47 @@
         @media(prefers-reduced-motion:reduce){.ds-feature-card,.ds-start-card{transition:none}}
     </style>
 
+
+<style id="dalzon-enterprise-visual-system">
+:root{--bg:#050b14;--bg-soft:#091522;--surface:rgba(11,23,38,.72);--surface-solid:#0c1827;--text:#f4f8ff;--muted:#9caabd;--primary:#2d91ff;--primary-2:#00d1ff;--accent:#8174ff;--border:rgba(87,166,255,.18);--shadow:0 24px 90px rgba(0,0,0,.35);--header:rgba(5,12,22,.72);--radius:26px;--blue:#2d91ff;--blue-light:#00d1ff;--dark:#050b14;--card-dark:rgba(11,23,38,.72);--border-dark:rgba(87,166,255,.18);--container:min(1160px,94%)}
+body{font-family:"Inter",sans-serif;background:radial-gradient(circle at 10% 10%,rgba(0,184,255,.09),transparent 28%),radial-gradient(circle at 90% 20%,rgba(111,92,255,.10),transparent 30%),var(--bg);color:var(--text)}
+body.light{--bg:#f4f8fc;--bg-soft:#eaf1f8;--surface:rgba(255,255,255,.68);--surface-solid:#fff;--text:#07111f;--muted:#637286;--primary:#0878ff;--primary-2:#00b8ff;--accent:#6f5cff;--border:rgba(8,120,255,.14);--shadow:0 24px 80px rgba(8,35,70,.13);--header:rgba(255,255,255,.74);--border-dark:rgba(8,120,255,.14);--card-dark:rgba(255,255,255,.78);--blue:#0878ff;--blue-light:#00b8ff;background:radial-gradient(circle at 10% 10%,rgba(0,184,255,.07),transparent 28%),radial-gradient(circle at 90% 20%,rgba(111,92,255,.07),transparent 30%),var(--bg);color:var(--text)}
+h1,h2,h3,.section-title,.hero-title{font-family:"Space Grotesk","Inter",sans-serif}
+.site-background{z-index:-20}.background-grid{opacity:.09;background-image:linear-gradient(rgba(100,180,255,.32) 1px,transparent 1px),linear-gradient(90deg,rgba(100,180,255,.32) 1px,transparent 1px);background-size:70px 70px;mask-image:linear-gradient(to bottom,black,transparent 90%)}
+.light-orb{opacity:.22;filter:blur(115px)}.orb-one{background:#087cff}.orb-two{background:#6f5cff}body.light .background-grid{opacity:.045}
+#particles{position:fixed;inset:0;z-index:-10;overflow:hidden;pointer-events:none}.particle{position:absolute;width:2px;height:2px;border-radius:50%;background:var(--primary-2);opacity:.5;box-shadow:0 0 12px rgba(0,180,255,.55);animation:dsParticleFloat linear infinite}
+@keyframes dsParticleFloat{from{transform:translate3d(0,105vh,0);opacity:0}15%,80%{opacity:.55}to{transform:translate3d(25px,-15vh,0);opacity:0}}
+.header{top:15px;left:50%;right:auto;width:min(1160px,94%);transform:translateX(-50%);border:1px solid var(--border);border-radius:22px;background:var(--header);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);box-shadow:var(--shadow);transition:background .3s ease,border-color .3s ease,box-shadow .3s ease}
+.header.scrolled{top:15px;background:var(--header);border-color:var(--border);box-shadow:var(--shadow)}body.light .header.scrolled{background:var(--header);border-color:var(--border)}
+.navbar{height:68px}.nav{gap:clamp(10px,1.35vw,21px)}.nav-link{font-size:11px;color:var(--muted);font-weight:650}.nav-link:hover{color:var(--text)}.nav-link::after{height:2px;border-radius:5px;background:linear-gradient(90deg,var(--primary),var(--accent))}
+.brand-name{font-family:"Space Grotesk",sans-serif;font-size:14px;letter-spacing:.8px}.brand-tagline{font-size:7px;letter-spacing:1.1px}.brand-logo-img{border-radius:13px}
+.theme-toggle{border-color:var(--border);background:var(--surface);color:var(--text);border-radius:13px;transition:.3s ease}body.light .theme-toggle{background:var(--surface);border-color:var(--border);color:var(--text)}
+.login-button{border-radius:14px;background:linear-gradient(135deg,var(--primary),var(--accent));box-shadow:0 12px 32px rgba(0,120,255,.22)}
+.mobile-menu{border:1px solid var(--border);border-radius:13px;background:var(--surface);color:var(--text)}
+.hero{min-height:100svh;padding:155px 0 105px}.hero-photo,.hero-overlay{display:none!important;background:none!important}
+.hero-glow{width:min(620px,65vw);height:min(620px,65vw);right:-130px;top:12%;background:radial-gradient(circle at 35% 30%,rgba(255,255,255,.75),rgba(0,180,255,.34) 18%,rgba(80,60,255,.20) 46%,transparent 72%);filter:blur(2px);opacity:.72;z-index:-1}
+.hero-glow::after{content:"";position:absolute;inset:18%;border-radius:50%;border:1px solid rgba(0,180,255,.25);box-shadow:0 0 70px rgba(0,150,255,.18),inset 0 0 60px rgba(100,80,255,.12);animation:dsOrbRotate 22s linear infinite}
+@keyframes dsOrbRotate{to{transform:rotate(360deg)}}body.light .hero-glow{background:radial-gradient(circle at 35% 30%,rgba(255,255,255,.9),rgba(0,180,255,.22) 18%,rgba(80,60,255,.12) 46%,transparent 72%);opacity:.85}
+.hero-content{position:relative;z-index:2;max-width:850px}.hero-title{font-size:clamp(54px,8vw,100px);line-height:.95;letter-spacing:-5px;font-weight:700}
+.hero-title-accent{background:linear-gradient(100deg,var(--primary),var(--primary-2),var(--accent));background-size:200%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:dsGradientFlow 6s linear infinite}
+@keyframes dsGradientFlow{50%{background-position:100% 50%}}
+.hero-description{color:var(--muted);max-width:690px}.hero-description strong{color:var(--text)}body.light .hero-description,body.light .hero-description strong{color:var(--text)}
+.hero-bottom{gap:28px}.hero-stat{border-color:var(--border)}.hero-stat span{color:var(--muted)}
+.button,.login-button{border-radius:15px;transition:transform .3s ease,box-shadow .3s ease,border-color .3s ease}.button-primary{background:linear-gradient(135deg,var(--primary),var(--accent));box-shadow:0 14px 38px rgba(0,120,255,.24)}
+.button-secondary{border:1px solid var(--border);background:var(--surface);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);color:var(--text)}body.light .button-secondary{background:var(--surface);border-color:var(--border);color:var(--text)}
+.section-label,.section-kicker{color:var(--primary-2)}.section-title{font-weight:700;letter-spacing:-2.5px}.section-text{color:var(--muted)}
+.card,.ds-feature-card,.ds-start-card,.ds-faq-item,.ecosystem-main,.ecosystem-side,.cta{border:1px solid var(--border);background:var(--surface);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);box-shadow:var(--shadow);border-radius:var(--radius)}
+body.light .card,body.light .ds-feature-card,body.light .ds-start-card,body.light .ds-faq-item{background:var(--surface);border-color:var(--border);box-shadow:var(--shadow)}
+.card h3,.ds-feature-card h3,.ds-start-card h3,.ds-faq-item summary{font-family:"Space Grotesk",sans-serif;color:var(--text)}.card p,.ds-feature-card p,.ds-start-card p,.ds-faq-item p{color:var(--muted)}
+.ds-feature-icon{color:var(--primary-2);background:rgba(45,145,255,.12);border-color:var(--border)}.ds-step{color:var(--primary-2)}
+.ds-contact-panel{border:1px solid var(--border);background:radial-gradient(ellipse at 85% 0%,rgba(57,135,221,.2),transparent 45%),var(--surface);box-shadow:var(--shadow);backdrop-filter:blur(20px)}
+body.light .ds-contact-panel{background:linear-gradient(135deg,rgba(232,243,255,.92),rgba(255,255,255,.9));border-color:var(--border)}body.light .ds-contact-panel .section-title{color:var(--text)}body.light .ds-contact-panel .section-text{color:var(--muted)}
+.footer{border-top:1px solid var(--border)}
+@media(max-width:900px){.header{top:9px;width:calc(100% - 22px)}.navbar{height:64px}.nav{top:77px;left:0;right:0;width:100%;padding:14px;border:1px solid var(--border);border-radius:19px;background:var(--surface-solid);box-shadow:var(--shadow);backdrop-filter:blur(22px)}body:not(.light) .nav{background:rgba(7,17,31,.97)}.header-actions{gap:9px}.hero-glow{right:-210px;top:18%}}
+@media(max-width:620px){.header{top:8px;width:calc(100% - 16px)}.navbar{height:60px}.hero{padding:125px 0 80px}.hero-title{font-size:clamp(48px,13vw,68px);letter-spacing:-3px}.hero-bottom{gap:16px}.hero-stat{padding-left:12px}}
+@media(prefers-reduced-motion:reduce){.particle,.hero-glow::after,.hero-title-accent{animation:none!important}}
+</style>
+
 </head>
 
 
@@ -1818,6 +1858,8 @@
     <!-- =====================================================
          BACKGROUND
          ===================================================== -->
+
+    <div id="particles" aria-hidden="true"></div>
 
     <div class="site-background">
 
@@ -2013,12 +2055,7 @@
             class="hero"
             id="accueil"
         >
-
-            <div class="hero-photo"></div>
-
-            <div class="hero-overlay"></div>
-
-            <div class="hero-glow"></div>
+<div class="hero-glow"></div>
 
 
             <div class="container">
@@ -2051,13 +2088,7 @@
                         et accompagne les acteurs de l’éducation au quotidien.
                     </p>
 
-                    <div class="ds-launch-status" aria-label="Plateforme déjà lancée">
-                        <svg viewBox="0 0 24 24" aria-hidden="true">
-                            <path d="M12 2.3 14.7 4l3.1-.1 1.2 2.9 2.6 1.8-.7 3.2.7 3.2-2.6 1.8-1.2 2.9-3.1-.1L12 21.3 9.3 19.6l-3.1.1L5 16.8l-2.6-1.8.7-3.2-.7-3.2L5 6.8l1.2-2.9 3.1.1L12 2.3Z"/>
-                            <path d="m8.1 12.1 2.5 2.5 5.4-5.4"/>
-                        </svg>
-                        <span>Plateforme déjà lancée</span>
-                    </div>
+                    
 
                     <div class="hero-buttons">
 
@@ -3749,6 +3780,24 @@ body.light .cta{background:radial-gradient(ellipse at 88% 0%,rgba(111,187,255,.2
 body.light .cta-title{color:#102943}
 body.light .cta-text{color:#4b6178}
 </style>
+
+
+<script id="dalzon-enterprise-particles">
+(function(){
+  "use strict";
+  const layer=document.getElementById("particles");
+  if(!layer || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  for(let i=0;i<34;i++){
+    const dot=document.createElement("span");
+    dot.className="particle";
+    dot.style.left=(Math.random()*100).toFixed(2)+"%";
+    dot.style.animationDuration=(13+Math.random()*17).toFixed(2)+"s";
+    dot.style.animationDelay=(-Math.random()*24).toFixed(2)+"s";
+    dot.style.opacity=(.2+Math.random()*.45).toFixed(2);
+    layer.appendChild(dot);
+  }
+})();
+</script>
 
 </body>
 </html>
